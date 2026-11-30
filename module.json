@@ -2,7 +2,7 @@
   "id": "fu-suite",
   "title": "Fabula Ultima Suite",
   "description": "Installs the whole family of Fabula Ultima modules for Project FU in one go (Battle UI, Victory Screen, Shop & Economy, Projects & Downtime, Advanced Class Mechanics, Combat Simulator, Encounter Builder, Character Creator, plus the optional Battle Animations, Living Sprites and HD-2D look), and gathers their buttons into one Fabula Ultima launcher.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "George Sowidan"
@@ -46,6 +46,6 @@
   ],
   "url": "https://github.com/EclipseGS27/fu-suite",
   "manifest": "https://github.com/EclipseGS27/fu-suite/releases/latest/download/module.json",
-  "download": "https://github.com/EclipseGS27/fu-suite/releases/download/v1.0.0/fu-suite.zip",
+  "download": "https://github.com/EclipseGS27/fu-suite/releases/download/v1.0.1/fu-suite.zip",
   "bugs": "https://github.com/EclipseGS27/fu-suite/issues"
 }
